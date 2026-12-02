@@ -1,0 +1,5 @@
+افتح DigitalLibrarySystem.sln في Visual Studio على Windows.
+ثبت .NET 10 SDK و SQL Server Express LocalDB ثم Restore NuGet Packages و Build Solution.
+شغل المشروع F5. قاعدة البيانات تتنشأ تلقائياً مع بيانات تجريبية.
+admin / admin123
+نفذ الاختبارات قبل الرفع. النسخة تستخدم قاعدة جديدة ولا تستورد بيانات SQLite القديمة.
